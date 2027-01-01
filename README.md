@@ -102,6 +102,30 @@ Additional documentation, hardware information and project media are available i
 
 **ESDRAS TCHANA GUFO**
 
+
+## 11. Project Gallery
+
+### Complete System
+
+![Complete NFC access control prototype](media/photos/01_Gesamtaufbau.webp)
+
+### System Operation
+
+| Access Denied | Access Granted | Waiting for Card |
+|---|---|---|
+| ![Access denied](media/photos/02_Zugriff_verweigert.webp) | ![Access granted](media/photos/03_Zugriff_erlaubt.webp) | ![Waiting screen](media/photos/04_Bereit_zur_Karte.webp) |
+
+### Hardware Components
+
+| PN532 NFC Module | ESP32 Controller |
+|---|---|
+| ![PN532](media/photos/05_PN532_Modul.webp) | ![ESP32](media/photos/06_ESP32_Controller.webp) |
+
+| Wiring Overview | Relay Module | LED Connections |
+|---|---|---|
+| ![Wiring](media/photos/07_Verdrahtung_Seitenansicht.webp) | ![Relay](media/photos/08_Relaismodul.webp) | ![LEDs](media/photos/09_LED_Anschluss.webp) |
+
+
 Embedded Systems | Cybersecurity | Information Technology
 
 GitHub: [esdras-key](https://github.com/esdras-key)
