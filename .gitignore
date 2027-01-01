@@ -1,1 +1,3 @@
 
+# Private NFC card identifiers
+/src/secrets.h
